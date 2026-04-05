@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Jejak Karbon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="background">
+        <div class="container">
+            <h2>jejak karbon</h2>
+            <label for="kategori">Pilih Kategori:</label>
+            <select id="kategori">
+                <option value="ac">AC</option>
+                <option value="mobil">Mobil</option>
+                <option value="lampu">Lampu</option>
+                <option value="motor">Motor</option>
+                <option value="tv">TV</option>
+            </select>    
+                <label for="jumlah">Masukkan jumlah penggunaan (jam):</label>
+                <input type="number" id="jumlah" min="1" placeholder="Masukkan angka">
+                <label for="jumlah">Jumlah Barang yang dipakai:</label>
+                <input type="number" id="barang" min="1" placeholder="Masukkan angka">
+                <button onclick="hitungJejakKarbon()">Hitung</button>
+                <h3 id="hasil"></h3>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
